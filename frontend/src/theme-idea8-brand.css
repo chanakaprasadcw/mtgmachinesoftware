@@ -1,0 +1,335 @@
+/*
+ * Idea8 brand layer
+ * Keeps the original CardFlow/Card Fair layout and applies the approved
+ * Idea8 palette with a highly readable grotesk typography system.
+ */
+
+:root {
+  color-scheme: light;
+  --idea8-mint: #bedbbe;
+  --idea8-green: #07cb10;
+  --idea8-forest: #012501;
+  --idea8-white: #f8fcf8;
+  --idea8-mint-soft: #e9f4e9;
+  --idea8-mint-deep: #a9c9aa;
+  --idea8-forest-soft: #0b3b0e;
+  --font-heading: Montserrat, "Neue Montreal", Arial, sans-serif;
+  --font-body: "Neue Montreal", Montserrat, Arial, sans-serif;
+
+  --navy: var(--idea8-forest);
+  --navy-soft: var(--idea8-forest-soft);
+  --cream: #edf6ed;
+  --paper: var(--idea8-white);
+  --paper-deep: var(--idea8-mint);
+  --coral: var(--idea8-green);
+  --yellow: var(--idea8-mint);
+  --teal: var(--idea8-green);
+  --purple: var(--idea8-forest-soft);
+  --ink-muted: #426445;
+  --bg: var(--cream);
+  --bg-deep: var(--idea8-mint);
+  --surface: var(--paper);
+  --surface-2: var(--idea8-mint-soft);
+  --surface-3: var(--idea8-mint-deep);
+  --line: var(--idea8-forest);
+  --line-soft: #b2cdb3;
+  --text: var(--idea8-forest);
+  --muted: #426445;
+  --muted-2: #668269;
+  --cyan: var(--idea8-green);
+  --green: #058d0b;
+  --amber: #527b2c;
+  --red: #a63232;
+  --violet: var(--idea8-forest-soft);
+  --game-accent: var(--idea8-green) !important;
+  --shadow: 5px 5px 0 rgb(1 37 1 / 14%);
+  font-family: var(--font-body);
+}
+
+html {
+  --game-accent: var(--idea8-green) !important;
+}
+
+body,
+button,
+input,
+select {
+  font-family: var(--font-body);
+}
+
+.brand-name,
+.brand-subtitle,
+.eyebrow,
+.breadcrumb,
+.mode-badge strong,
+.panel-heading h2,
+.panel-heading h3,
+.section-index,
+.section-count,
+.field-group label,
+.field-label,
+.capability-strip > span,
+.input-identity strong,
+.output-number,
+.rule-kind,
+.output-heading-meta,
+.button,
+.job-status,
+.card-sequence,
+.movement-route,
+.movement-status,
+.event-list article div span {
+  font-family: var(--font-body);
+}
+
+.page-title-row h1,
+.run-title-block h2 {
+  font-family: var(--font-heading);
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+
+body {
+  background-color: var(--cream);
+  background-image: radial-gradient(rgb(1 37 1 / 7%) 0.7px, transparent 0.7px);
+}
+
+.festival-stripe {
+  border-color: var(--idea8-forest);
+  background: repeating-linear-gradient(
+    90deg,
+    var(--idea8-green) 0 64px,
+    var(--idea8-mint) 64px 128px,
+    var(--idea8-forest) 128px 192px,
+    var(--idea8-mint) 192px 256px
+  );
+}
+
+.topbar {
+  color: var(--idea8-mint-soft);
+  background: rgb(1 37 1 / 98%);
+}
+
+.brand-mark {
+  border-color: var(--idea8-mint-soft);
+  color: var(--idea8-forest);
+  background: var(--idea8-green);
+  box-shadow: 3px 3px 0 var(--idea8-mint);
+}
+
+.brand-name { color: var(--idea8-white); }
+.brand-subtitle { color: rgb(190 219 190 / 72%); }
+
+.topbar-context {
+  border-color: rgb(190 219 190 / 28%);
+  background: rgb(190 219 190 / 7%);
+}
+
+.topbar-context .eyebrow { color: rgb(190 219 190 / 65%); }
+
+.topbar-context strong {
+  color: var(--idea8-green);
+  font-family: var(--font-heading);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.topbar-context strong::before {
+  color: var(--idea8-mint);
+  content: '•';
+}
+
+.status-pill {
+  border-color: rgb(190 219 190 / 24%);
+  color: rgb(233 244 233 / 74%);
+}
+
+.status-pill.safety,
+.status-pill.stream-on {
+  border-color: rgb(7 203 16 / 55%);
+  color: #73e778;
+  background: rgb(7 203 16 / 11%);
+}
+
+.pennant-rail {
+  border-color: var(--idea8-forest);
+  background: var(--idea8-forest);
+}
+
+.pennant-rail span { border-top-color: var(--idea8-green); }
+.pennant-rail span:nth-child(4n + 2) { border-top-color: var(--idea8-mint); }
+.pennant-rail span:nth-child(4n + 3) { border-top-color: #6fe276; }
+.pennant-rail span:nth-child(4n) { border-top-color: #7da67f; }
+
+.breadcrumb strong,
+.page-title-row h1 em {
+  color: var(--idea8-green);
+}
+
+.page-title-row h1 em::after {
+  background: var(--idea8-mint);
+}
+
+.page-title-row p {
+  color: #426445;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.mode-badge {
+  border-color: var(--idea8-forest);
+  color: var(--idea8-forest);
+  background: var(--idea8-mint);
+  box-shadow: 4px 4px 0 var(--idea8-green);
+}
+
+.view-tabs button.active {
+  color: var(--idea8-forest);
+  background: var(--idea8-green);
+}
+
+.view-tabs button span,
+.view-tabs button.active span {
+  background: var(--idea8-mint);
+}
+
+.panel,
+.field-group input,
+.field-group select,
+.bin-editor select,
+.input-cell,
+.output-cell {
+  color: var(--idea8-forest);
+}
+
+.section-index {
+  color: var(--idea8-forest);
+  background: var(--idea8-mint);
+  box-shadow: 2px 2px 0 var(--idea8-green);
+}
+
+.field-group input:focus,
+.field-group select:focus,
+.bin-editor select:focus {
+  border-color: var(--idea8-green);
+  box-shadow: 0 0 0 3px rgb(7 203 16 / 16%);
+}
+
+.capability-strip,
+.editor-status-row {
+  background: var(--idea8-mint-soft);
+}
+
+.input-cell.state-feeding {
+  background: #e1f6e2;
+  box-shadow: 4px 0 var(--idea8-green) inset;
+}
+
+.input-cell.state-jammed {
+  background: #edf0d4;
+  box-shadow: 4px 0 #6e8f45 inset;
+}
+
+.input-cell.disabled,
+.output-cell.disabled {
+  border-color: #a7b9a8;
+  color: #718173;
+  background: #dfe9df;
+}
+
+.input-identity > svg,
+.input-cell.enabled .input-identity > svg,
+.output-cell.enabled .output-cell-topline svg {
+  color: #058d0b;
+}
+
+.power-toggle.on,
+.switch.on {
+  color: var(--idea8-white);
+  background: var(--idea8-green);
+}
+
+.output-cell::before,
+.output-cell.enabled::before,
+.output-cell:nth-child(4n + 2)::before,
+.output-cell:nth-child(4n + 3)::before,
+.output-cell:nth-child(4n)::before {
+  background: var(--idea8-green);
+}
+
+.output-cell.selected {
+  background: #f1fbf1;
+  box-shadow: 4px 4px 0 var(--idea8-green);
+}
+
+.output-cell.state-full {
+  background: #e2efd3;
+  box-shadow: 4px 4px 0 #6b954c;
+}
+
+.capacity-track span { background: var(--idea8-green); }
+
+.option-chip-grid button.active {
+  color: var(--idea8-forest);
+  background: var(--idea8-mint);
+}
+
+.editor-explainer {
+  border-left-color: var(--idea8-green);
+  background: var(--idea8-mint-soft);
+}
+
+.editor-explainer svg { color: #058d0b; }
+
+.launch-bar,
+.next-job-bar {
+  color: var(--idea8-white);
+  background: var(--idea8-forest);
+  box-shadow: 6px 6px 0 var(--idea8-green);
+}
+
+.launch-icon {
+  color: var(--idea8-forest);
+  background: var(--idea8-mint);
+  box-shadow: 2px 2px 0 var(--idea8-green);
+}
+
+.button.primary {
+  color: var(--idea8-forest);
+  background: var(--idea8-green);
+}
+
+.button.primary:hover:not(:disabled) {
+  background: #28d530;
+}
+
+.button.secondary {
+  color: var(--idea8-forest);
+  background: var(--idea8-mint);
+}
+
+.button.ghost {
+  box-shadow: 3px 3px 0 var(--idea8-green);
+}
+
+.progress-track span,
+.event-marker {
+  background: var(--idea8-green);
+}
+
+.metric-card:nth-child(1),
+.metric-card:nth-child(2) { box-shadow: 4px 4px 0 var(--idea8-green); }
+.metric-card:nth-child(3) { box-shadow: 4px 4px 0 var(--idea8-mint-deep); }
+.metric-card:nth-child(4) { box-shadow: 4px 4px 0 var(--idea8-forest-soft); }
+
+.movement-route strong { color: #047f0a; }
+
+.movement-status {
+  color: var(--idea8-forest);
+  background: var(--idea8-mint);
+}
+
+@media (max-width: 820px) {
+  .page-title-row p { font-size: 13px; }
+}
